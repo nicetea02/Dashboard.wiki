@@ -1,0 +1,18 @@
+Script in python for data collection from file structure and writing to DB
+For every parameter file of the VeriSeq NIPT, there is one python script for collection and writing:
+* "Quantification report":https://github.com/nicetea02/Dashboard/blob/master/Quant_report_automated_insert.py
+* "Reagent report":https://github.com/nicetea02/Dashboard/blob/master/Reagent_report_automated_insert.py
+* "Run parameters":https://github.com/nicetea02/Dashboard/blob/master/Run_parameters_automated_insert.py
+* "Sequencing report":https://github.com/nicetea02/Dashboard/blob/master/Sequencing_report_automated_insert.py
+
+_The data collection scripts need to be executed in a specific order, this due to restrictions regarding primary keys in the MySQL DB._
+
+Every script is based on the same structure.
+*Duplicate detection*
+First a connection with the MySQL database and a list is created containing the primary key column of the table. This list is compared against a list containing all folder names of the NIPT_Output folder. When a non-match is found, this record will be collected and created.
+
+*Data collection*
+The next part of the script is navigating to the correct directory containing the correct file. This file structure is always the same and different parameters will be found in different files. A list containing the parameters collected from the file is created.
+
+*Data insertion*
+As a last step, the list described above will be used as values inside a SQL query so that the parameters can be inserted into the database.
