@@ -1,0 +1,7 @@
+Welcome to the Dashboard wiki!
+
+This web application was developed to create a quality control for the run parameters of the VeriSeq NIPT of Illumina.
+The contents of the web application and add-ons are as follows:
+* Python script to create MySQL db
+* Python scripts for data collection and transfer to MySQL db
+* Actual web application with complete back and front-end
