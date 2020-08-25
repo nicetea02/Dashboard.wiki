@@ -10,4 +10,4 @@ Run the scripts in this order:
 2. Reagent_report_automated_insert.py
 3. Run_parameters_automated_insert.py
 4. Sequencing_report_automated_insert.py
-##3. Setting up the web application
+## 3. Setting up the web application
