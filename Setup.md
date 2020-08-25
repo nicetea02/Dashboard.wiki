@@ -11,3 +11,13 @@ Run the scripts in this order:
 3. Run_parameters_automated_insert.py
 4. Sequencing_report_automated_insert.py
 ## 3. Setting up the web application
+When running the application locally, a server hosting is required. During the development was XAMPP used. 
+Following file structure needs to be used:
+The folder ://C/program files/XAMPP/htdocs needs to contain:
+-All PHP and CSS files in the folder site2
+-All PHP files in the folder graphs
+-All PHP files in folder db_connects (copy whole folder to /htdocs)
+-Whole folder ContactForm_v5
+## 4. Starting the web application
+To be able to run all of the PHP scripts, a apache server needs to be started. This can be done by opening the XAMPP program and start the apache server.
+In a webbrowser, navigate to ://localhost/homepage.php to enter the web application's homepage
