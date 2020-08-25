@@ -1,0 +1,5 @@
+## The graphs/boxplot are not showing
+To use the web application, a internet connection is required. This connection is used to fetch the right version of used ajax, Jquery,...
+
+## The lotnumber and/or anomaly summary gives an error.
+Make sure there is always one entry present in the database. The scripts iterates over the results gathered from the database, no data = no iteration = error.
