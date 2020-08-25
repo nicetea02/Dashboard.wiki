@@ -5,7 +5,7 @@ To create this table, print HTML was used inside the PHP script. The PHP script 
 
 # Quality control table [(link)](https://github.com/nicetea02/Dashboard/blob/master/site2/QC_module_overview.php)
 
-The QC_module_overview script is a simple HTML table containing a summary of all the parameters of the last 14 runs. The PHP script enables to establish a connection with the MySQL database using a PDO (PHP data objects). This represents the connection between the database and PHP. Next a query will gather all the necessary information and print it into a HTML table. Each header of the table is a link to another web page, containing a graph of the values over time. By having this information and seeing a visually trend analysis, allows to perform preventative interventions before a big issue occurs.
+The QC_module_overview script is a simple HTML table containing a summary of all the parameters of the last 14 runs. The PHP script enables to establish a connection with the MySQL database using a PDO (PHP data objects). This represents the connection between the database and PHP. Next a query will gather all the necessary information and print it into a HTML table. Each header of the table is a link to another web page, containing a graph of the values over time. This information together with a visually trend analysis allows it to perform preventative interventions before a big issue occurs.
 
 # Visual trend analysis
 * [Cluster density ](https://github.com/nicetea02/Dashboard/blob/master/site2/graphs/cluster_density_Graph.php) / [Cluster density-db connection](https://github.com/nicetea02/Dashboard/blob/master/site2/graphs/db_connects/cluster_density_db_connect.php)
