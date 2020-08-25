@@ -1,2 +1,1 @@
-An extra added to the database is the ability to follow-up lotnumbers used during the VeriSeq NIPT and a database to store all the positive NIPT samples.
-A request form is available through a navigation button in the summary tables. This form is used as input to the MySQL datbase containing the respective table of the lotnumbers or positive samples.
+The ability to follow-up lotnumbers used during the VeriSeq NIPT and a database to store all the positive NIPT samples is additionally added to the database. A request form is available through a navigation button in the summary tables. This form is used as input to the MySQL datbase containing the respective table of the lotnumbers or positive samples.
